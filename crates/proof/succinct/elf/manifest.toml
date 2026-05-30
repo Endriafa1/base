@@ -17,7 +17,7 @@
 
 [[elfs]]
 name = "range-elf-embedded"
-sha256 = "b678508eb6d75befac282b9af9cb873d112a424f6a5fbdc4213b31628c0c2f8a"
+sha256 = "73598fe4c9a07e21201cd0d49149575a841e8401419ae85a3b9dc19af75b0897"
 
 [[elfs]]
 name = "aggregation-elf"
